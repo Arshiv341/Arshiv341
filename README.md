@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ritik%20Tiwari&fontSize=55&desc=DevOps%20%26%20Cloud%20%7C%20Full%20Stack%20Developer&descAlignY=65" width="100%" alt="Ritik Tiwari, DevOps and Cloud, Full Stack Developer" />
+<img src="./banner.svg" width="100%" alt="Ritik Tiwari, DevOps and Cloud, Full Stack Developer" />
 
 </div>
 
@@ -69,5 +69,3 @@ Cisco Networking · ISRO Geo-Data Sharing · Infosys HTML5 · Git & GitHub Maste
 
 ## 🌐 Portfolio
 <a href="https://ritiktiwari.netlify.app"><img src="https://image.thum.io/get/width/700/crop/450/https://ritiktiwari.netlify.app" width="420" alt="Screenshot of https://ritiktiwari.netlify.app" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
