@@ -1,21 +1,73 @@
-# 💫 About Me:
-👋 Hi, I'm Ritik<br><br>🚀 IT Student | Full Stack Developer | Java & DSA Enthusiast | Linux & Security Learner<br><br>I am a highly motivated IT student with a strong passion for software development, problem-solving, and system-level understanding.<br>I believe in learning things from depth, not just surface level, and I continuously push myself to improve my technical skills.<br><br>I enjoy working on real-world projects, exploring how systems work internally, and building solutions that are efficient, scalable, and practical.<br><br>🧠 Technical Skills & Interests<br>💻 Programming & Core CS<br><br>Java (Strong command on OOPs, Collections, Strings, Multithreading basics)<br><br>Data Structures & Algorithms (DSA)<br><br>Arrays, Strings, Linked List, Stack, Queue<br><br>Recursion, Searching, Sorting<br><br>Problem-solving mindset (logic > ratta)<br><br>Object-Oriented Programming (OOPs) concepts in depth<br><br>🌐 Full Stack Development<br><br>Frontend<br><br>HTML5, CSS3<br><br>Tailwind CSS<br><br>JavaScript (Core + DOM + logic building)<br><br>React.js (Component-based architecture)<br><br>Backend<br><br>Java with Spring Boot<br><br>REST API development<br><br>Authentication & backend logic<br><br>Database<br><br>MySQL<br><br>Schema design & CRUD operations<br><br>Deployment<br><br>Frontend + Backend deployment<br><br>DNS configuration & hosting basics<br><br>🐧 Linux, Security & Hacking (Learning Phase)<br><br>Comfortable with Linux environment<br><br>Interested in Linux-based hacking & cybersecurity<br><br>Understanding:<br><br>How systems work internally<br><br>File systems, permissions, processes<br><br>Exploring ethical hacking concepts step-by-step<br><br>I believe security knowledge makes a developer stronger, not dangerous.<br><br>🤖 AI & Advanced Tech Interests<br><br>AI-powered web applications<br><br>Resume ATS checker & analyzer<br><br>Automation using APIs<br><br>Curious about how AI models work behind the scenes<br><br>📚 Learning Philosophy<br><br>🔥 Depth over shortcuts<br><br>🧩 Logic-based understanding<br><br>🛠️ Learn → Practice → Build → Improve<br><br>❌ No blind copying, only clarity<br><br>I like breaking complex concepts into simple logic, relating new topics with previous knowledge, and learning in a way that actually sticks.<br><br>🎯 Goals & Vision<br><br>Become a strong Full Stack Developer<br><br>Master DSA for interviews & real-world logic<br><br>Build AI-integrated web projects<br><br>Gain solid command over system design<br><br>Grow into a professional software engineer who understands both code & system<br><br>🤝 Collaboration & Teamwork<br><br>Open to team projects<br><br>Comfortable sharing ideas & responsibilities<br><br>Believe teamwork multiplies learning<br><br>📫 Let’s Connect<br><br>Always open to discussing tech, logic, development & ideas<br><br>Looking for people who love learning & building<br><br>💡 Fun Fact<br><br>While others scroll reels,<br>I debug code, explore systems, and plan my next level 🚀
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ritik%20Tiwari&fontSize=55&desc=DevOps%20%26%20Cloud%20%7C%20Full%20Stack%20Developer&descAlignY=65" width="100%" alt="Ritik Tiwari, DevOps and Cloud, Full Stack Developer" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/arshiv_341/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ritik-tiwari-it/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:drritik341@gmail.com) 
+</div>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Arshiv341&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Arshiv341&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Arshiv341&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+B.Tech IT, ABES Engineering College, Ghaziabad (2023–2027)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Arshiv341&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Hands-on with Linux, Docker, Jenkins, GitHub Actions and AWS EC2, and I build full stack web apps.
+Looking for **fresher roles** in DevOps/Cloud, Full Stack Development and L2 System Support.
 
----
-[![](https://visitcount.itsvg.in/api?id=Arshiv341&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://ritiktiwari.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritik-tiwari-it/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:drritik341@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/arshiv_341/)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Featured Projects
+
+### EvalAI: AI-powered handwritten answer sheet evaluation
+<a href="https://evalai.dev"><img src="https://image.thum.io/get/width/700/crop/450/https://evalai.dev" width="420" alt="Screenshot of https://evalai.dev" /></a>
+
+- OCR with Google Cloud Vision and scoring + feedback with Gemini AI
+- Queue-based bulk PDF evaluation with automated Excel reports
+- Dockerized, with a GitHub Actions CI/CD pipeline
+- **Stack:** React, Node.js, Express, MongoDB, JWT
+- 🔗 [evalai.dev](https://evalai.dev)
+
+### Jenkins deployment to AWS EC2
+- Jenkins job that deploys a GitHub-hosted website to Apache on an Ubuntu EC2 server over SSH
+
+### Dockerized web server
+- Apache server set up with Docker Compose: port mapping, restart policies, logs and troubleshooting
+
+### NS Furnitures: freelance website
+<a href="https://nsfurnitures.in"><img src="https://image.thum.io/get/width/700/crop/450/https://nsfurnitures.in" width="420" alt="Screenshot of https://nsfurnitures.in" /></a>
+
+- Responsive business website with EmailJS enquiries
+- 🔗 [nsfurnitures.in](https://nsfurnitures.in)
+
+### MiniVSCode: Java IDE
+- JavaFX IDE with code editing, file management and Java compile/run
+- 🔗 [Source code](https://github.com/Arshiv341/ABES-java-code-editor)
+
+## 💼 Experience
+- **Project Intern / Software Engineer Intern, ABES Engineering College** (2026 – Present): EvalAI REST APIs, OCR pipelines, Docker and CI/CD
+- **Frontend Developer Intern, MetalMarket.in**
+
+## 🛠️ Tech Stack
+
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=java,js,python,bash" alt="java, js, python, bash" />
+
+**Web & Database**<br>
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap,nodejs,express,mongodb,mysql" alt="react, html, css, tailwind, bootstrap, nodejs, express, mongodb, mysql" />
+
+**DevOps, Cloud & Tools**<br>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,docker,jenkins,githubactions,aws,nginx,git,github,postman,vercel,netlify" alt="linux, ubuntu, kali, docker, jenkins, githubactions, aws, nginx, git, github, postman, vercel, netlify" />
+
+## 📚 Currently Learning
+- Kubernetes (Deployments and Services) and Terraform
+- Microsoft Azure (preparing for AZ-900)
+
+## 🏅 Certifications
+Cisco Networking · ISRO Geo-Data Sharing · Infosys HTML5 · Git & GitHub Masterclass
+[View certificates](https://drive.google.com/drive/folders/1e_iaslU7nyu1n1RH-oMnXIJQ_FzF_6K4?usp=sharing)
+
+## 📊 GitHub Activity
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Arshiv341&theme=dark&hide_border=true)
+
+## 🌐 Portfolio
+<a href="https://ritiktiwari.netlify.app"><img src="https://image.thum.io/get/width/700/crop/450/https://ritiktiwari.netlify.app" width="420" alt="Screenshot of https://ritiktiwari.netlify.app" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
