@@ -17,13 +17,13 @@ Looking for **fresher roles** in DevOps/Cloud, Full Stack Development and L2 Sys
 ## 🚀 Featured Projects
 
 ### EvalAI: AI-powered handwritten answer sheet evaluation
-<a href="https://evalai.dev"><img src="https://image.thum.io/get/width/700/crop/450/https://evalai.dev" width="420" alt="Screenshot of https://evalai.dev" /></a>
+<a href="https://home.evalai.dev"><img src="https://image.thum.io/get/width/700/crop/450/https://home.evalai.dev" width="420" alt="Screenshot of https://home.evalai.dev" /></a>
 
 - OCR with Google Cloud Vision and scoring + feedback with Gemini AI
 - Queue-based bulk PDF evaluation with automated Excel reports
 - Dockerized, with a GitHub Actions CI/CD pipeline
 - **Stack:** React, Node.js, Express, MongoDB, JWT
-- 🔗 [evalai.dev](https://evalai.dev)
+- 🔗 [home.evalai.dev](https://home.evalai.dev)
 
 ### Jenkins deployment to AWS EC2
 - Jenkins job that deploys a GitHub-hosted website to Apache on an Ubuntu EC2 server over SSH
